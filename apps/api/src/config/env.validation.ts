@@ -1,6 +1,7 @@
 import { plainToInstance, Transform } from 'class-transformer';
 import {
   IsBoolean,
+  IsIn,
   IsInt,
   IsOptional,
   IsString,
@@ -10,6 +11,7 @@ import {
   MinLength,
   validateSync,
 } from 'class-validator';
+import { LOG_LEVELS, LogLevelName } from '../common/logging/app-logger';
 
 /**
  * Environment schema, validated at boot by ConfigModule (fail fast on bad values).
@@ -35,6 +37,10 @@ export class EnvironmentVariables {
   @Min(1)
   @Max(65535)
   PORT: number = 3000;
+
+  // Logger level (LLD §11.1): error | warn | info | debug. No debug in production.
+  @IsIn(LOG_LEVELS)
+  LOG_LEVEL: LogLevelName = 'info';
 
   // --- Phase 2: outbound Teams messaging ---
   // When false (default) or when any credential is missing, the app uses the

@@ -4,7 +4,7 @@
 
 | Field | Value |
 |---|---|
-| Workspace project | POD base |
+| Workspace project | Chit Fund Management |
 
 > **Workspace project** is the TZ Workspace (OpenProject) project that holds this project's tasks, by name or identifier (case and spaces ignored). Developers take and check their tasks there (`node .claude/hooks/task.js check <id>`), not on `TASK_BOARD.md`.
 

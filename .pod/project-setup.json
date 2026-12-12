@@ -1,0 +1,117 @@
+{
+  "client": "TZ Customer",
+  "project": "Chit Fund Management",
+  "code": "P007",
+  "database": "PostgreSQL",
+  "tracker": "TZ Workspace (OpenProject) (p007)",
+  "environments": "dev, staging, production",
+  "hosting": "AWS",
+  "integration": "develop",
+  "deliveryMode": "team",
+  "team": [
+    {
+      "role": "Client contact",
+      "code": "CLIENT",
+      "name": "",
+      "handle": "",
+      "backup": "",
+      "approver": "— (business/scope approver)"
+    },
+    {
+      "role": "Business Analyst",
+      "code": "BA",
+      "name": "",
+      "handle": "",
+      "backup": "",
+      "approver": "No"
+    },
+    {
+      "role": "Requirement Analyzer",
+      "code": "RA",
+      "name": "",
+      "handle": "",
+      "backup": "",
+      "approver": "No"
+    },
+    {
+      "role": "Solution Architect",
+      "code": "SA",
+      "name": "",
+      "handle": "",
+      "backup": "",
+      "approver": "Yes"
+    },
+    {
+      "role": "UI / UX Designer",
+      "code": "UX",
+      "name": "",
+      "handle": "",
+      "backup": "",
+      "approver": "No"
+    },
+    {
+      "role": "Project Manager",
+      "code": "PM",
+      "name": "Tamilarasan R",
+      "handle": "",
+      "backup": "",
+      "approver": "No"
+    },
+    {
+      "role": "QA Engineer",
+      "code": "QA",
+      "name": "",
+      "handle": "",
+      "backup": "",
+      "approver": "No"
+    },
+    {
+      "role": "Developer — web",
+      "code": "DEV-WEB",
+      "name": " Ashraf Akram N",
+      "handle": "",
+      "backup": "",
+      "approver": "No"
+    },
+    {
+      "role": "Developer — API",
+      "code": "DEV-API",
+      "name": " Ashraf Akram N",
+      "handle": "",
+      "backup": "",
+      "approver": "No"
+    },
+    {
+      "role": "Developer — mobile",
+      "code": "DEV-MOB",
+      "name": " Ashraf Akram N",
+      "handle": "",
+      "backup": "",
+      "approver": "No"
+    },
+    {
+      "role": "Code Reviewer",
+      "code": "REV",
+      "name": "",
+      "handle": "",
+      "backup": "",
+      "approver": "Yes"
+    },
+    {
+      "role": "Security / VAPT",
+      "code": "SEC",
+      "name": "",
+      "handle": "",
+      "backup": "",
+      "approver": "No"
+    },
+    {
+      "role": "Release / DevOps",
+      "code": "OPS",
+      "name": "",
+      "handle": "",
+      "backup": "",
+      "approver": "Yes (infra/CI only)"
+    }
+  ]
+}

@@ -17,9 +17,9 @@
 | UI / UX Designer | UX |  | _(pending)_ | No |  |
 | Project Manager | PM | Tamilarasan R | _(pending)_ | No |  |
 | QA Engineer | QA |  | _(pending)_ | No |  |
-| Developer — web | DEV-WEB | Ashraf Akram N | _(pending)_ | No |  |
+| Developer — web | DEV-WEB | Mohanraj Sundaram | _(pending)_ | No |  |
 | Developer — API | DEV-API | Mohanraj Sundaram | _(pending)_ | No |  |
-| Developer — mobile | DEV-MOB | Ashraf Akram N | _(pending)_ | No |  |
+| Developer — mobile | DEV-MOB | Mohanraj Sundaram | _(pending)_ | No |  |
 | Code Reviewer | REV |  | _(pending)_ | Yes |  |
 | Security / VAPT | SEC |  | _(pending)_ | No |  |
 | Release / DevOps | OPS | Ganeshsankar V | ganeshsankar-v-tz | Yes (infra/CI only) |  |

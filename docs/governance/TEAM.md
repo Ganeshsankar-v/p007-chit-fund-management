@@ -22,4 +22,4 @@
 | Developer — mobile | DEV-MOB | Ashraf Akram N | _(pending)_ | No |  |
 | Code Reviewer | REV |  | _(pending)_ | Yes |  |
 | Security / VAPT | SEC |  | _(pending)_ | No |  |
-| Release / DevOps | OPS |  | _(pending)_ | Yes (infra/CI only) |  |
+| Release / DevOps | OPS |  | Ganeshsankat V | Yes (infra/CI only) |  |

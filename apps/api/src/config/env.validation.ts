@@ -29,6 +29,12 @@ export class EnvironmentVariables {
   @MinLength(16, { message: 'JWT_SECRET must be at least 16 characters' })
   JWT_SECRET: string = 'dev-only-jwt-secret-change-me';
 
+  // ES256 access-token verify key, PEM (LLD §11.1). Optional until the LLD
+  // auth is wired (Q-004); PolicyModule fails at boot without it.
+  @IsOptional()
+  @IsString()
+  JWT_PUBLIC_KEY?: string;
+
   @IsString()
   @MinLength(16, { message: 'SERVICE_TOKEN must be at least 16 characters' })
   SERVICE_TOKEN: string = 'dev-only-service-token-change-me';

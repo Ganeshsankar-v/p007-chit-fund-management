@@ -1,0 +1,51 @@
+.ds-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-4) var(--space-12);
+  border-radius: var(--radius-full);
+  font: var(--font-label);
+  white-space: nowrap;
+}
+
+.ds-chip__dot {
+  width: 6px;
+  height: 6px;
+  border-radius: var(--radius-full);
+  background: currentColor;
+}
+
+.ds-chip--success {
+  background: var(--color-status-success-bg);
+  color: var(--color-status-success-fg);
+}
+
+.ds-chip--warning {
+  background: var(--color-status-warning-bg);
+  color: var(--color-status-warning-fg);
+}
+
+.ds-chip--danger {
+  background: var(--color-status-danger-bg);
+  color: var(--color-status-danger-fg);
+}
+
+.ds-chip--info {
+  background: var(--color-status-info-bg);
+  color: var(--color-status-info-fg);
+}
+
+.ds-chip--neutral {
+  background: var(--color-status-neutral-bg);
+  color: var(--color-status-neutral-fg);
+}
+
+.ds-chip--accent {
+  background: var(--color-accent-subtle);
+  color: var(--color-accent-strong);
+}
+
+.ds-chip--brand {
+  background: var(--color-bg-brand-subtle);
+  color: var(--color-text-brand);
+}

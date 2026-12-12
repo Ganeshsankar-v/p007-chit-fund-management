@@ -1,0 +1,91 @@
+/* Shared by TextField (Figma 3:79) and SelectField (Figma 3:97). */
+.ds-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  width: 320px;
+  max-width: 100%;
+}
+
+.ds-field__label {
+  font: var(--font-label);
+  color: var(--color-text-primary);
+}
+
+.ds-field__control {
+  position: relative;
+}
+
+.ds-field__input {
+  box-sizing: border-box;
+  width: 100%;
+  height: 48px;
+  padding: 0 var(--space-16);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  background: var(--color-bg-surface);
+  color: var(--color-text-primary);
+  font: var(--font-body);
+}
+
+.ds-field__input::placeholder {
+  color: var(--color-text-muted);
+}
+
+/* Focus and error use a 2px border; inset padding by 1px so text does not shift. */
+.ds-field__input:focus {
+  outline: none;
+  padding: 0 calc(var(--space-16) - 1px);
+  border: 2px solid var(--color-border-focus);
+  box-shadow: var(--focus-ring);
+}
+
+.ds-field__input[aria-invalid='true'] {
+  padding: 0 calc(var(--space-16) - 1px);
+  border: 2px solid var(--color-status-danger-fg);
+}
+
+.ds-field__input:disabled {
+  background: var(--color-bg-muted);
+  color: var(--color-text-disabled);
+  cursor: not-allowed;
+}
+
+/* The design puts 4px between field and message; the column gap is 8px. */
+.ds-field__message {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  margin: calc(var(--space-4) - var(--space-8)) 0 0;
+  font: var(--font-supporting);
+  color: var(--color-text-secondary);
+}
+
+.ds-field__message--error {
+  color: var(--color-status-danger-fg);
+}
+
+.ds-field__message svg {
+  flex: none;
+}
+
+/* Select: native control with the design's chevron drawn over it. */
+.ds-field__input--select {
+  appearance: none;
+  padding-right: calc(var(--space-16) + 20px + var(--space-8));
+  cursor: pointer;
+}
+
+.ds-field__input--select:focus,
+.ds-field__input--select[aria-invalid='true'] {
+  padding-right: calc(var(--space-16) + 20px + var(--space-8) - 1px);
+}
+
+.ds-field__chevron {
+  position: absolute;
+  top: 50%;
+  right: var(--space-16);
+  transform: translateY(-50%);
+  color: var(--color-text-secondary);
+  pointer-events: none;
+}

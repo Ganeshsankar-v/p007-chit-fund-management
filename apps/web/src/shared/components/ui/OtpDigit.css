@@ -1,0 +1,22 @@
+.ds-otp {
+  box-sizing: border-box;
+  width: 48px;
+  height: 56px;
+  padding: 0;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  background: var(--color-bg-surface);
+  color: var(--color-text-primary);
+  font: var(--font-h3);
+  text-align: center;
+}
+
+.ds-otp:focus {
+  outline: none;
+  border: 2px solid var(--color-border-focus);
+  box-shadow: var(--focus-ring);
+}
+
+.ds-otp[aria-invalid='true'] {
+  border: 2px solid var(--color-status-danger-fg);
+}

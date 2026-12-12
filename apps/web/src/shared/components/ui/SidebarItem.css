@@ -1,0 +1,50 @@
+.ds-sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-12);
+  box-sizing: border-box;
+  width: 232px;
+  max-width: 100%;
+  height: 44px;
+  padding: 0 var(--space-12);
+  border-radius: var(--radius-md);
+  color: var(--color-text-nav);
+  font: var(--font-label);
+  text-decoration: none;
+}
+
+.ds-sidebar-item:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+
+.ds-sidebar-item__icon {
+  display: inline-flex;
+  flex: none;
+  width: 20px;
+  height: 20px;
+}
+
+.ds-sidebar-item__label {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+.ds-sidebar-item__indicator {
+  display: none;
+  flex: none;
+  width: 4px;
+  height: 20px;
+  border-radius: 2px;
+  background: var(--color-accent-default);
+}
+
+.ds-sidebar-item--active {
+  background: var(--color-action-primary);
+  color: var(--color-text-on-brand);
+}
+
+.ds-sidebar-item--active .ds-sidebar-item__indicator {
+  display: block;
+}

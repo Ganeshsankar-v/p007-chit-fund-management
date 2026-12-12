@@ -1,0 +1,59 @@
+.ds-checkbox {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-12);
+  font: var(--font-body);
+  color: var(--color-text-primary);
+  cursor: pointer;
+}
+
+/* Visually hidden but focusable; the box below shows its state. */
+.ds-checkbox__input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  opacity: 0;
+}
+
+.ds-checkbox__box {
+  box-sizing: border-box;
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--color-bg-surface);
+  color: var(--color-text-on-brand);
+}
+
+.ds-checkbox__check {
+  visibility: hidden;
+}
+
+.ds-checkbox__input:checked + .ds-checkbox__box {
+  border-color: var(--color-action-primary);
+  background: var(--color-action-primary);
+}
+
+.ds-checkbox__input:checked + .ds-checkbox__box .ds-checkbox__check {
+  visibility: visible;
+}
+
+.ds-checkbox__input:focus-visible + .ds-checkbox__box {
+  box-shadow: var(--focus-ring);
+}
+
+.ds-checkbox__input:disabled + .ds-checkbox__box {
+  background: var(--color-action-disabled-bg);
+  border-color: var(--color-border-strong);
+}
+
+.ds-checkbox:has(.ds-checkbox__input:disabled) {
+  color: var(--color-text-disabled);
+  cursor: not-allowed;
+}

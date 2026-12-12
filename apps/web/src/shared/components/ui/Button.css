@@ -1,0 +1,76 @@
+.ds-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-8);
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  background: transparent;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.ds-button:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+
+.ds-button--m {
+  height: 44px;
+  padding: 0 var(--space-20);
+  font: var(--font-button);
+}
+
+.ds-button--s {
+  height: 36px;
+  padding: 0 var(--space-12);
+  font: var(--font-label);
+}
+
+.ds-button--primary {
+  background: var(--color-action-primary);
+  color: var(--color-text-on-brand);
+}
+
+.ds-button--primary:hover:enabled {
+  background: var(--color-action-primary-hover);
+}
+
+.ds-button--secondary {
+  background: var(--color-bg-surface);
+  border-color: var(--color-border-strong);
+  color: var(--color-text-primary);
+}
+
+.ds-button--secondary:hover:enabled {
+  background: var(--color-bg-muted);
+}
+
+.ds-button--ghost {
+  color: var(--color-text-brand);
+}
+
+.ds-button--ghost:hover:enabled {
+  background: var(--color-bg-brand-subtle);
+}
+
+.ds-button--danger {
+  background: var(--color-action-danger);
+  color: var(--color-text-on-brand);
+}
+
+.ds-button--danger:hover:enabled {
+  background: var(--color-action-danger-hover);
+}
+
+/* Disabled is a colour change, not opacity (Figma 3:51). Ghost stays unfilled. */
+.ds-button:disabled {
+  background: var(--color-action-disabled-bg);
+  border-color: transparent;
+  color: var(--color-text-disabled);
+  cursor: not-allowed;
+}
+
+.ds-button--ghost:disabled {
+  background: transparent;
+}

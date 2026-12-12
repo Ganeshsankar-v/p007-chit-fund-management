@@ -1,0 +1,29 @@
+.language-toggle {
+  display: inline-flex;
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.language-toggle__option {
+  font: var(--font-label);
+  padding: var(--space-4) var(--space-12);
+  border: 0;
+  background: transparent;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+}
+
+.language-toggle__option[lang='ta'] {
+  font-family: 'Noto Sans Tamil', system-ui, sans-serif;
+}
+
+.language-toggle__option[aria-pressed='true'] {
+  background: var(--color-action-primary);
+  color: var(--color-text-on-brand);
+}
+
+.language-toggle__option:focus-visible {
+  outline: 2px solid var(--color-border-focus);
+  outline-offset: -2px;
+}

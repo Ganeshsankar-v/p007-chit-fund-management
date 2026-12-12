@@ -2,6 +2,7 @@ import { render, screen } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
 import { afterEach, beforeEach, expect, it, vi } from 'vitest';
 import { API_TOKEN_KEY, USER_NAME_KEY } from '../shared/auth/tokenStore';
+import { LanguageProvider } from '../shared/i18n/LanguageProvider';
 import { App } from './App';
 
 beforeEach(() => {
@@ -19,9 +20,11 @@ afterEach(() => {
 
 function renderApp(initialEntries: string[] = ['/']) {
   return render(
-    <MemoryRouter initialEntries={initialEntries}>
-      <App />
-    </MemoryRouter>,
+    <LanguageProvider>
+      <MemoryRouter initialEntries={initialEntries}>
+        <App />
+      </MemoryRouter>
+    </LanguageProvider>,
   );
 }
 
@@ -35,6 +38,7 @@ it('renders the shell with the signed-in user when a session exists', async () =
   ).toBeInTheDocument();
   expect(screen.getByText('Ganesan RT')).toBeInTheDocument();
   expect(screen.getByRole('button', { name: 'Log out' })).toBeInTheDocument();
+  expect(screen.getByRole('button', { name: 'தமிழ்' })).toBeInTheDocument();
   // Let the HealthCard's async fetch settle so its state update is flushed
   // inside React's act() scope (avoids the act(...) warning).
   expect(await screen.findByText('Database down')).toBeInTheDocument();

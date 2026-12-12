@@ -1,6 +1,7 @@
 import { useState, type ReactNode } from 'react';
 import { NavLink, useNavigate } from 'react-router-dom';
 import { useApiToken } from '../shared/auth/useApiToken';
+import { LanguageToggle } from '../shared/i18n/LanguageToggle';
 import { Icon, type IconName } from '../shared/ui/Icon';
 
 /** Sidebar entries. `end` keeps `/` from matching every Teams route. */
@@ -68,6 +69,7 @@ export function AppLayout({ children }: AppLayoutProps) {
           <h1 className="app-header__title">AI SDLC Orchestrator</h1>
         </div>
         <div className="app-user">
+          <LanguageToggle />
           {userName ? <span className="app-user__name">{userName}</span> : null}
           <button type="button" className="btn btn--small" onClick={handleLogout}>
             Log out

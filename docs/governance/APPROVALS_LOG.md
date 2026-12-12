@@ -34,3 +34,4 @@
 | 2026-12-12 | Team Creation v1 | BA | Demo BA | Approved | Super admin final approval. |
 | 2026-12-12 | Team Creation v2 | BA | Demo BA | Approved | Recorded in the onboarding app |
 | 2026-12-12 | Web Sign-off | BA | Demo BA | Approved | All 12 documents approved in the onboarding app; last: Team Creation v2 |
+| 2026-12-12 | OPS Sign-off | BA | Demo BA | Approved | Super admin final approval. |

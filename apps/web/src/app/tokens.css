@@ -1,0 +1,153 @@
+/*
+ * Design tokens from the approved UI design (Figma "Foundations &
+ * Components": variables, text styles, effect styles). Names follow the
+ * Figma variable names. Components use the semantic tokens, never the
+ * primitives or raw values. Light theme only: the design has one mode.
+ */
+:root {
+  /* Primitives */
+  --color-ink-900: #0f1e3d;
+  --color-ink-800: #162b55;
+  --color-ink-700: #1e3a73;
+  --color-ink-600: #2a4c8f;
+  --color-ink-500: #3d62ad;
+  --color-ink-200: #c9d5ec;
+  --color-ink-100: #e6ecf7;
+  --color-ink-50: #f3f6fb;
+  --color-gold-700: #8a5a12;
+  --color-gold-600: #b7791f;
+  --color-gold-500: #d69e2e;
+  --color-gold-100: #fdf3dc;
+  --color-neutral-900: #111827;
+  --color-neutral-700: #374151;
+  --color-neutral-600: #4b5563;
+  --color-neutral-500: #6b7280;
+  --color-neutral-400: #9ca3af;
+  --color-neutral-300: #d1d5db;
+  --color-neutral-200: #e5e7eb;
+  --color-neutral-100: #f3f4f6;
+  --color-neutral-50: #f9fafb;
+  --color-neutral-0: #ffffff;
+  --color-green-700: #15803d;
+  --color-green-100: #dcfce7;
+  --color-amber-700: #b45309;
+  --color-amber-100: #fef3c7;
+  --color-red-700: #b91c1c;
+  --color-red-600: #dc2626;
+  --color-red-100: #fee2e2;
+  --color-blue-700: #1d4ed8;
+  --color-blue-100: #dbeafe;
+
+  /* Semantic colours */
+  --color-bg-canvas: var(--color-neutral-50);
+  --color-bg-surface: var(--color-neutral-0);
+  --color-bg-muted: var(--color-neutral-100);
+  --color-bg-brand-subtle: var(--color-ink-50);
+  --color-bg-nav: var(--color-ink-900);
+  --color-border-default: var(--color-neutral-200);
+  --color-border-strong: var(--color-neutral-300);
+  --color-border-focus: var(--color-ink-500);
+  --color-text-primary: var(--color-neutral-900);
+  --color-text-secondary: var(--color-neutral-600);
+  --color-text-muted: var(--color-neutral-500);
+  --color-text-on-brand: var(--color-neutral-0);
+  --color-text-brand: var(--color-ink-700);
+  --color-text-nav: var(--color-ink-200);
+  --color-text-disabled: var(--color-neutral-400);
+  --color-action-primary: var(--color-ink-700);
+  --color-action-primary-hover: var(--color-ink-800);
+  --color-action-secondary-bg: var(--color-neutral-0);
+  --color-action-disabled-bg: var(--color-neutral-200);
+  --color-action-danger: var(--color-red-700);
+  --color-action-danger-hover: var(--color-red-600);
+  --color-accent-default: var(--color-gold-600);
+  --color-accent-strong: var(--color-gold-700);
+  --color-accent-subtle: var(--color-gold-100);
+  --color-status-success-fg: var(--color-green-700);
+  --color-status-success-bg: var(--color-green-100);
+  --color-status-warning-fg: var(--color-amber-700);
+  --color-status-warning-bg: var(--color-amber-100);
+  --color-status-danger-fg: var(--color-red-700);
+  --color-status-danger-bg: var(--color-red-100);
+  --color-status-info-fg: var(--color-blue-700);
+  --color-status-info-bg: var(--color-blue-100);
+  --color-status-neutral-fg: var(--color-neutral-700);
+  --color-status-neutral-bg: var(--color-neutral-100);
+
+  /* Spacing */
+  --space-0: 0;
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-20: 20px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-40: 40px;
+  --space-48: 48px;
+  --space-64: 64px;
+
+  /* Radius */
+  --radius-none: 0;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-full: 999px;
+
+  /* Effects */
+  --elevation-1: 0 1px 3px rgb(15 31 61 / 0.06), 0 1px 2px rgb(15 31 61 / 0.04);
+  --elevation-2: 0 4px 12px -2px rgb(15 31 61 / 0.1);
+  --elevation-3: 0 16px 32px -8px rgb(15 31 61 / 0.18);
+  --focus-ring: 0 0 0 3px rgb(61 97 173 / 0.35);
+
+  /*
+   * Typography. Each text style is a `font` shorthand plus letter spacing.
+   * Amounts stay in Inter in both languages, as in the design.
+   */
+  --font-family-text: 'Inter', system-ui, sans-serif;
+  --font-family-amount: 'Inter', system-ui, sans-serif;
+
+  --font-display: 700 40px/48px var(--font-family-text);
+  --font-h1: 600 32px/40px var(--font-family-text);
+  --font-h2: 600 24px/32px var(--font-family-text);
+  --font-h3: 600 20px/28px var(--font-family-text);
+  --font-h4: 600 18px/24px var(--font-family-text);
+  --font-body: 400 16px/24px var(--font-family-text);
+  --font-body-strong: 600 16px/24px var(--font-family-text);
+  --font-supporting: 400 14px/20px var(--font-family-text);
+  --font-label: 500 14px/20px var(--font-family-text);
+  --font-button: 600 16px/24px var(--font-family-text);
+  --font-caption: 400 12px/16px var(--font-family-text);
+  --font-overline: 600 12px/16px var(--font-family-text);
+  --font-table: 400 14px/20px var(--font-family-text);
+  --font-table-header: 600 12px/16px var(--font-family-text);
+  --font-amount-l: 700 28px/36px var(--font-family-amount);
+  --font-amount-m: 600 18px/24px var(--font-family-amount);
+
+  --tracking-display: -0.01em;
+  --tracking-h1: -0.01em;
+  --tracking-h2: -0.01em;
+  --tracking-overline: 0.04em;
+  --tracking-amount-l: -0.01em;
+}
+
+/* Tamil text styles: Noto Sans Tamil with taller line heights. */
+:root:lang(ta) {
+  --font-family-text: 'Noto Sans Tamil', system-ui, sans-serif;
+
+  --font-display: 700 40px/56px var(--font-family-text);
+  --font-h1: 600 32px/46px var(--font-family-text);
+  --font-h2: 600 24px/36px var(--font-family-text);
+  --font-h3: 600 20px/32px var(--font-family-text);
+  --font-h4: 600 18px/28px var(--font-family-text);
+  --font-body: 400 16px/28px var(--font-family-text);
+  --font-body-strong: 600 16px/28px var(--font-family-text);
+  --font-supporting: 400 14px/24px var(--font-family-text);
+  --font-label: 500 14px/24px var(--font-family-text);
+  --font-button: 600 16px/28px var(--font-family-text);
+  --font-caption: 400 12px/20px var(--font-family-text);
+  --font-overline: 600 12px/20px var(--font-family-text);
+  --font-table: 400 14px/24px var(--font-family-text);
+  --font-table-header: 600 12px/20px var(--font-family-text);
+}

@@ -1,0 +1,29 @@
+# Machine-local SDK path - never committed
+local.properties
+.gradle/
+.kotlin/
+build/
+**/build/
+captures/
+*.iml
+.idea/
+.cxx/
+.externalNativeBuild/
+
+# Per-flavour Firebase config - never committed (LLD 11.3)
+google-services.json
+**/google-services.json
+GoogleService-Info.plist
+**/GoogleService-Info.plist
+
+# Signing material
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
+
+# Xcode
+iosApp/**/xcuserdata/
+iosApp/**/*.xcworkspace/xcuserdata/
+iosApp/build/
+iosApp/DerivedData/

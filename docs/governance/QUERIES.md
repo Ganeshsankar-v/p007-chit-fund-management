@@ -11,4 +11,4 @@
 
 | Q | Date | From | To | Type | Ref | Question / request | Blocking? | Status | Answer / resolution |
 |---|---|---|---|---|---|---|---|---|---|
-| Q-001 | 2026-12-12 | From PM | To OPS | Handoff | Repo setup | Repo created by the onboarding app. Apply branch protection on `main`, `develop` and `release/*`, read it back, then record the OPS repo setup sign-off in APPROVALS_LOG.md (needed before G4). | Yes, for G4 | Open | |
+| Q-001 | 2026-12-12 | From PM | To OPS | Handoff | Repo setup | Repo created by the onboarding app. Apply branch protection on `main`, `develop` and `release/*`, read it back, then record the OPS repo setup sign-off in APPROVALS_LOG.md (needed before G4). | Yes, for G4 | Closed | Protection applied and read back; sign-off in APPROVALS_LOG 2026-12-12 |

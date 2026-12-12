@@ -1,0 +1,53 @@
+.ds-app-bar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+  box-sizing: border-box;
+  width: 100%;
+  height: 56px;
+  padding: var(--space-0) var(--space-16);
+  border-bottom: 1px solid var(--color-border-default);
+  background: var(--color-bg-surface);
+}
+
+.ds-app-bar__back,
+.ds-app-bar__action {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+}
+
+.ds-app-bar__back {
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-md);
+  background: none;
+  color: var(--color-text-primary);
+  cursor: pointer;
+}
+
+.ds-app-bar__back:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+
+.ds-app-bar__back > svg {
+  width: 24px;
+  height: 24px;
+}
+
+.ds-app-bar__action {
+  color: var(--color-text-secondary);
+}
+
+.ds-app-bar__title {
+  flex: 1 0 0;
+  min-width: 0;
+  margin: 0;
+  color: var(--color-text-primary);
+  font: var(--font-h4);
+  overflow-wrap: break-word;
+}

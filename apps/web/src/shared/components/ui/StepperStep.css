@@ -1,0 +1,34 @@
+.ds-step {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+  color: var(--color-text-primary);
+  font: var(--font-label);
+}
+
+.ds-step__dot {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-full);
+  background: var(--color-action-primary);
+  color: var(--color-text-on-brand);
+}
+
+.ds-step__label {
+  white-space: nowrap;
+}
+
+.ds-step--upcoming {
+  color: var(--color-text-muted);
+}
+
+.ds-step--upcoming .ds-step__dot {
+  border: 2px solid var(--color-border-strong);
+  background: var(--color-bg-surface);
+  color: var(--color-text-muted);
+}

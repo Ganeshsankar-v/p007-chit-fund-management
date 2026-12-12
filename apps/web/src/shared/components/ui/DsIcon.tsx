@@ -1,4 +1,11 @@
-export type DsIconName = 'info' | 'check' | 'alert-triangle' | 'chevron-down' | 'home';
+export type DsIconName =
+  | 'info'
+  | 'check'
+  | 'alert-triangle'
+  | 'chevron-down'
+  | 'chevron-left'
+  | 'chevron-right'
+  | 'home';
 
 /** 20×20 stroke paths from the Figma library icons (page 2:102), drawn with currentColor. */
 const PATHS: Record<DsIconName, React.ReactNode> = {
@@ -16,6 +23,8 @@ const PATHS: Record<DsIconName, React.ReactNode> = {
     </>
   ),
   'chevron-down': <path d="M5 7.5L10 12.5L15 7.5" />,
+  'chevron-left': <path d="M12.5 5L7.5 10L12.5 15" />,
+  'chevron-right': <path d="M7.5 5L12.5 10L7.5 15" />,
   home: (
     <>
       <path d="M2.5 8.75L10 2.5L17.5 8.75" />

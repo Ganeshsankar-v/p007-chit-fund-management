@@ -1,0 +1,28 @@
+.ds-table-cell {
+  box-sizing: border-box;
+  height: 52px;
+  padding: var(--space-0) var(--space-16);
+  overflow: hidden;
+  border-bottom: 1px solid var(--color-border-default);
+  background: var(--color-bg-surface);
+  color: var(--color-text-primary);
+  font: var(--font-table);
+  text-align: left;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ds-table-cell--header {
+  height: 40px;
+  background: var(--color-bg-muted);
+  color: var(--color-text-secondary);
+  font: var(--font-table-header);
+}
+
+.ds-table-cell--body-strong {
+  font: var(--font-body-strong);
+}
+
+.ds-table-cell--numeric {
+  text-align: right;
+}
